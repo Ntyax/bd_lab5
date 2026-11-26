@@ -1,0 +1,6 @@
+db:
+  host: localhost
+  port: 3306
+  user: root
+  password: bdnasil7@Anas
+  database: it_inventory_lab3
